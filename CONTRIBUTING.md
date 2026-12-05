@@ -5,7 +5,7 @@ Thank you for your interest in contributing to **knowledge-lora**.
 ## Development setup
 
 ```bash
-git clone https://github.com/cl4wb0rg/knowledge-lora.git
+git clone https://github.com/MvdB/knowledge-lora.git
 cd knowledge-lora
 python -m venv .venv
 source .venv/bin/activate

@@ -1,7 +1,7 @@
 # SECURITY.md — knowledge-lora
 
 This project follows the same workspace-wide security baseline as other
-cl4wb0rg repositories.
+southbyte repositories.
 
 ---
 

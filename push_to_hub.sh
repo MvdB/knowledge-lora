@@ -139,7 +139,7 @@ card_content = f"""---
 {description}
 
 **Base model**: [mistralai/Ministral-3-14B-Base-2512](https://huggingface.co/mistralai/Ministral-3-14B-Base-2512)
-**Training code**: [knowledge-lora](https://github.com/cl4wb0rg/knowledge-lora)
+**Training code**: [knowledge-lora](https://github.com/MvdB/knowledge-lora)
 
 ## Usage
 
