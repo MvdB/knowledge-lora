@@ -89,7 +89,7 @@ Blackwell memory) — full BF16 with no quantisation.
 
 ```bash
 # 1. Clone
-git clone https://github.com/cl4wb0rg/knowledge-lora.git
+git clone https://github.com/MvdB/knowledge-lora.git
 cd knowledge-lora
 
 # 2. Create virtual environment
